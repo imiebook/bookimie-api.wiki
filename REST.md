@@ -9,6 +9,11 @@ Exemple d'implementation de l'API REST avec le controller UsersController
 * add user POST /users
 * delete user DELETE /users/{id}
 
+Les routes sont définit dans le fichier routing.yml : 
+* routing.yml : definit que le controller est accessible par appel REST
+* UsersController : on utilise des annotations pour définir la route exact de chaque action
+![](https://image.ibb.co/iUqehR/getUsers.png)
+
 ## Validation
 
 La validation est implémentée grâce au fichier UsersValidator et au fichier validation.yml : 
