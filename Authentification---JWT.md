@@ -15,4 +15,4 @@ RESPONSE :
 ## Utilisateur par défault : 
 
 * _username = test@test.fr
-* _password = test
+* _password = p@ssword
