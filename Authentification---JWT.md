@@ -8,7 +8,9 @@ PARAMETERS :
 * _username : email de l'utilisateur
 * _password : password de l'utilisateur
 
-Response : {token: %TOKEN ID%}
+RESPONSE : 
+
+{token: %TOKEN ID%}
 
 ## Utilisateur par défault : 
 
