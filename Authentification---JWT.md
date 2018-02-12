@@ -2,7 +2,8 @@
 
 **POST**
 
-URI : http://localhost:3001/app_dev.php/login_check
+DEV URI : http://localhost:3001/app_dev.php/login_check
+PROD URI : http://10.1.4.21:3001/app_dev.php/login_check
 
 PARAMETERS : 
 * _username : email de l'utilisateur
