@@ -10,5 +10,5 @@ Response : {token: <TOKEN ID>}
 
 ## Utilisateur par défault : 
 
-_username = test@test.fr
-_password = test
+* _username = test@test.fr
+* _password = test
