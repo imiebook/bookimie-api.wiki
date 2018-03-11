@@ -18,3 +18,9 @@ RESPONSE :
 
 * _username = test@test.fr
 * _password = p@ssword
+
+## Mot de passe oublié
+
+/resetpassword/{email}
+
+Envoie le nouveau password par mail.
